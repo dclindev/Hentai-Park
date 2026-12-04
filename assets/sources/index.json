@@ -23,6 +23,16 @@
       "description": "角色卡"
     },
     {
+      "key": "hsck",
+      "name": "黄色仓库",
+      "version": "0.0.4",
+      "type": "video",
+      "category": "adult",
+      "file": "hsck.js",
+      "description": "聚合成人视频，支持分类、搜索与原生 HLS 播放",
+      "minAppVersion": "0.13.6"
+    },
+    {
       "key": "risu_realm",
       "name": "RisuRealm",
       "version": "0.0.4",
